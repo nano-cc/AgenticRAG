@@ -1,0 +1,29 @@
+# PostgreSQL + zhparser 测试配置
+# 用于中文全文检索测试
+
+services:
+  # PostgreSQL + zhparser
+  postgres-zhparser:
+    build:
+      context: ./containers/postgres-zhparser
+      dockerfile: Dockerfile
+    container_name: pesticide-zhparser-test
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: zhparser_test_db
+      POSTGRES_INITDB_ARGS: "--encoding=UTF-8 --lc-collate=C --lc-ctype=C"
+    volumes:
+      - postgres_zhparser_data:/var/lib/postgresql/data
+    ports:
+      - "5433:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d zhparser_test_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: "no"
+
+volumes:
+  postgres_zhparser_data:
+    driver: local

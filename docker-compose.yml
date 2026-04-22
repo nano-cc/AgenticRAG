@@ -1,0 +1,232 @@
+
+services:
+  # ==================== 数据库层 ====================
+  # PostgreSQL + pgvector
+  postgres:
+    image: pgvector/pgvector:pg17
+    container_name: pesticideRAG-postgres
+    env_file: .env
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_INITDB_ARGS: "--encoding=UTF-8 --lc-collate=C --lc-ctype=C"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./containers/postgres/init.sql:/docker-entrypoint-initdb.d/init.sql
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres_user -d pesticide_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+    networks:
+      - pesticideRAG_net
+
+  # Elasticsearch (关键词检索)
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.15.0
+    container_name: pesticideRAG-elasticsearch
+    environment:
+      - discovery.type=single-node
+      - xpack.security.enabled=false
+      - xpack.security.enrollment.enabled=false
+      - ES_JAVA_OPTS=-Xms512m -Xmx512m
+    volumes:
+      - elasticsearch_data:/usr/share/elasticsearch/data
+    ports:
+      - "9200:9200"
+      - "9300:9300"
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:9200/_cluster/health || exit 1"]
+      interval: 10s
+      timeout: 10s
+      retries: 10
+    restart: unless-stopped
+    networks:
+      - pesticideRAG_net
+
+  # Redis (Celery Broker & Backend)
+  redis:
+    image: redis:7-alpine
+    container_name: pesticideRAG-redis
+    command: redis-server --appendonly yes
+    volumes:
+      - redis_data:/data
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+    networks:
+      - pesticideRAG_net
+
+  # MinIO (对象存储)
+  minio:
+    image: minio/minio:latest
+    container_name: pesticideRAG-minio
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
+    command: server /data --console-address ":9001"
+    volumes:
+      - minio_data:/data
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9000/minio/health/live"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+    networks:
+      - pesticideRAG_net
+
+  # ==================== 后端服务层 ====================
+  # FastAPI 后端
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: pesticideRAG-backend
+    env_file: .env
+    environment:
+      - DATABASE_URL=postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB}
+      - REDIS_URL=redis://redis:6379/0
+      - ELASTICSEARCH_URL=http://elasticsearch:9200
+      - MINIO_ENDPOINT=minio:9000
+      - MINIO_ACCESS_KEY=${MINIO_ROOT_USER}
+      - MINIO_SECRET_KEY=${MINIO_ROOT_PASSWORD}
+    volumes:
+      - ./backend/src:/app/src
+      - ./config:/app/src/config          # 全局配置模块 (Redis Stream 等配置)
+      - ./tasks:/app/src/tasks  # 挂载到 tasks 位置（覆盖软链接）
+      - ./engine:/app/src/engine  # Agent Engine 核心逻辑
+      - ./containers/backend/logs:/var/log/backend
+      - ./containers/backend/data:/data
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      elasticsearch:
+        condition: service_healthy
+      minio:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - pesticideRAG_net
+
+  # Celery Worker
+  celery-worker:
+    build:
+      context: ./celery_worker
+      dockerfile: Dockerfile
+    container_name: pesticideRAG-celery-worker
+    env_file: .env
+    environment:
+      - DATABASE_URL=postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB}
+      - REDIS_URL=redis://redis:6379/0
+      - ELASTICSEARCH_URL=http://elasticsearch:9200
+      - MINIO_ENDPOINT=minio:9000
+      - MINIO_ACCESS_KEY=${MINIO_ROOT_USER}
+      - MINIO_SECRET_KEY=${MINIO_ROOT_PASSWORD}
+    command: celery -A src.tasks.celery_app worker --loglevel=info --concurrency=4 -Q celery,chat
+    volumes:
+      - ./celery_worker/src:/app/src
+      - ./config:/app/src/config          # 全局配置模块
+      - ./tasks:/app/src/tasks  # 挂载到 tasks 位置（覆盖软链接）
+      - ./engine:/app/src/engine  # Agent Engine 核心逻辑
+      - ./containers/celery-worker/logs:/var/log/celery
+      - ./containers/celery-worker/data:/data
+    depends_on:
+      - postgres
+      - redis
+      - elasticsearch
+      - minio
+    restart: unless-stopped
+    networks:
+      - pesticideRAG_net
+
+  # Celery Beat (定时任务)
+  celery-beat:
+    build:
+      context: ./celery_worker
+      dockerfile: Dockerfile
+    container_name: pesticideRAG-celery-beat
+    env_file: .env
+    environment:
+      - DATABASE_URL=postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB}
+      - REDIS_URL=redis://redis:6379/0
+      - ELASTICSEARCH_URL=http://elasticsearch:9200
+      - MINIO_ENDPOINT=minio:9000
+      - MINIO_ACCESS_KEY=${MINIO_ROOT_USER}
+      - MINIO_SECRET_KEY=${MINIO_ROOT_PASSWORD}
+      - PYTHONPATH=/app
+    command: python -m celery -A src.celery_app beat --loglevel=info
+    volumes:
+      - ./celery_worker/src:/app/src
+      - ./config:/app/src/config          # 全局配置模块
+      - ./tasks:/app/src/tasks  # 挂载到 tasks 位置（覆盖软链接）
+      - ./engine:/app/src/engine  # Agent Engine 核心逻辑
+      - ./containers/celery-beat/logs:/var/log/celery-beat
+    depends_on:
+      - postgres
+      - redis
+      - elasticsearch
+      - minio
+    restart: unless-stopped
+    networks:
+      - pesticideRAG_net
+
+  # ==================== 前端层 ====================
+  # Chainlit 前端
+  chainlit:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: pesticideRAG-chainlit
+    env_file: .env
+    environment:
+      - BACKEND_URL=http://backend:8000
+      - REDIS_URL=redis://redis:6379/0
+    volumes:
+      - ./frontend/app.py:/app/app.py
+      - ./frontend/chainlit.md:/app/chainlit.md
+      - ./frontend/.chainlit:/app/.chainlit
+      - ./frontend/public:/app/public
+      - ./containers/chainlit/logs:/var/log/chainlit
+    ports:
+      - "8501:8501"
+    depends_on:
+      - backend
+      - redis
+    restart: unless-stopped
+    networks:
+      - pesticideRAG_net
+
+# ==================== 数据卷 ====================
+volumes:
+  postgres_data:
+    driver: local
+  elasticsearch_data:
+    driver: local
+  redis_data:
+    driver: local
+  minio_data:
+    driver: local
+
+# ==================== 网络 ====================
+networks:
+  pesticideRAG_net:
+    driver: bridge
+
+

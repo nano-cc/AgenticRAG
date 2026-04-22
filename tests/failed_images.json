@@ -1,0 +1,196 @@
+{
+  "direct_failed": [
+    {
+      "index": 12,
+      "img_anchor_id": "becf33334abe3abfd9a5ea5a92ae11d9f80041df1eaff06a7f535853add81233.jpg",
+      "img_path": "images/becf33334abe3abfd9a5ea5a92ae11d9f80041df1eaff06a7f535853add81233.jpg",
+      "img_full_path": "/mnt/Data/projs/AgentProjs/bedtimenews-agent/data/农药制剂与加工/images/becf33334abe3abfd9a5ea5a92ae11d9f80041df1eaff06a7f535853add81233.jpg",
+      "postfix": "jpg",
+      "section_title": "2.4.3.3 三角形法应用实例",
+      "context": "\n如图2-10所示，用三角形法作三元相图：\n\n① 分别配制油相、水相、助剂相。  \n② 先将油相与助剂相按一定质量比混合均匀。要求总质量一定（如 $10\\mathrm{g}$ ）并形成系列配比（如 $\\mathrm{O}:\\mathrm{S} = 1:9,2:8,\\dots ,9:1)$ 。  \n③ 在连续搅拌状态下将水相逐渐滴加到“ $\\mathrm{O} + \\mathrm{S}$ ”中，分别记录混合物发生透明、浑浊、液晶转折点时的水相用量，并计算各点时油相、助剂相、水相各自的质量分数。\n\n图2-10 三角形法制作三元相图示意图\n\n【例2-6】 $80\\%$ 敌草隆水分散粒剂分散剂的筛选\n\n水分散粒剂与可湿性粉剂一样，具有出色的悬浮性、分散性和稳定性；水分散粒剂具有更好的流动性，易于从容器中取出；且该剂型无粉尘飞扬，对施药者安全；其可制备成高浓度制剂，降低贮运费等。\n\n然而，水分散粒剂的成本较可湿性粉剂要高，其原因主要在于对助剂性能的要求更高，如可湿性粉剂中所采用的木质素磺酸盐钠盐类和萘磺酸钠盐甲醛缩合物类助剂，由于对水的硬度较敏感、热贮稳定性较差等原因在水分散粒剂中一般无法达到该",
+      "error": "timed out"
+    },
+    {
+      "index": 14,
+      "img_anchor_id": "bf26d51fd3cab9a806145a920bdf290cf4c0d709b96b802cc29b87f62cf3d48b.jpg",
+      "img_path": "images/bf26d51fd3cab9a806145a920bdf290cf4c0d709b96b802cc29b87f62cf3d48b.jpg",
+      "img_full_path": "/mnt/Data/projs/AgentProjs/bedtimenews-agent/data/农药制剂与加工/images/bf26d51fd3cab9a806145a920bdf290cf4c0d709b96b802cc29b87f62cf3d48b.jpg",
+      "postfix": "jpg",
+      "section_title": "2.4.3.4 三角形法在四组分系统中的拓展应用",
+      "context": "# 2.4.3.4 三角形法在四组分系统中的拓展应用\n\n如需考虑四个组分在配方筛选中的相互影响，可将四个组分（ $\\mathrm{A} + \\mathrm{B} + \\mathrm{C} + \\mathrm{D}$ ）拆分为一个组分与其余三个组分的混合的再次组合，从而应用三角形法进行研究。按照三角形法推导原则，可以得到图2-12，以说明四个组分的交互作用和拆分原理。\n\n第四种组分D与其余三个组分（A、B、C）中的任意两个组分的组合可以通过图2-12\n\n在一个平面中表示。\n\n那么如何表示D与A、B、C的关系呢，通过将同一个平面中的 $D$ 点进行重合，可以得出新的图形——四面体，如图2-12所示。\n\n当确定了D的含量，则剩余的A、B、C含量再通过常规的图2-13四组分系统中得出。由于该条件下，试验分析过程与常规三角形法基本相同，故此不再举例说明。\n\n![](images/bf26d51fd3cab9a806145a920bdf290cf4c0d709b96b802cc29b87f62cf3d48b.jpg)  \n图2-12 四组分系统中组分相互作用示意图\n\n![](images/bcdd22fefbd16397793fb697d4fcaa2443698cff46674d7d643fe54b0a406b38.jpg)  \n图2-13 四组分系统中研究方法示意图\n\n",
+      "error": "timed out"
+    },
+    {
+      "index": 16,
+      "img_anchor_id": "271efe81c45d953d5c6fbf4efabf6a31ae18811028b558b8f59ab0e6b94bfb78.jpg",
+      "img_path": "images/271efe81c45d953d5c6fbf4efabf6a31ae18811028b558b8f59ab0e6b94bfb78.jpg",
+      "img_full_path": "/mnt/Data/projs/AgentProjs/bedtimenews-agent/data/农药制剂与加工/images/271efe81c45d953d5c6fbf4efabf6a31ae18811028b558b8f59ab0e6b94bfb78.jpg",
+      "postfix": "jpg",
+      "section_title": "2.4.4.1 正交试验设计的优点",
+      "context": "设计有上述不足，但它能通过部分试验找到最优水平组合[4]。\n\n如对于3因素3水平试验，若不考虑交互作用，可利用正交表（3）安排，试验方案仅包含9个水平组合，就能反映试验方案包含27个水平组合的全面试验的情况，找出最佳的生产条件。\n\n在试验安排中，每个因素在研究的范围内选几个水平，就好比在选优区内打上网格，如果网格上的每个点都做试验，就是全面试验。如上例中，3个因素的选优区可以用一个立方体表示，3个因素各取3个水平，把立方体划分成27个格点，反映在图上就是立方体内的27个交叉点，见图2-14。\n\n(a)\n\n![](images/4eede5e6cd71665080649bd11e5989f999c065e50bc6521084146a79e2438910.jpg)  \n(b)   \n图2-14 3因素水平试验的均衡分散立体图\n\n若27个网格点都试验，就是全面试验，其试验方案如图2-14（b）所示。\n\n3因素3水平的全面试验水平组合数为 $3^{3} = 27$ ，4因素3水平的全面试验水平组合数为 $3^{4} = 81$ ，5因素3水平的全面试验水平组合数为 $3^{5} = 243$",
+      "error": "timed out"
+    },
+    {
+      "index": 26,
+      "img_anchor_id": "777ed92d865b8f58a05d91ed6c1cbc82abc96592513667dec0be242175d03501.jpg",
+      "img_path": "images/777ed92d865b8f58a05d91ed6c1cbc82abc96592513667dec0be242175d03501.jpg",
+      "img_full_path": "/mnt/Data/projs/AgentProjs/bedtimenews-agent/data/农药制剂与加工/images/777ed92d865b8f58a05d91ed6c1cbc82abc96592513667dec0be242175d03501.jpg",
+      "postfix": "jpg",
+      "section_title": "3.2.5 增效剂",
+      "context": "3，4-亚甲二氧苄基（胡椒基），是增效剂中品种最多、应用最广的一类，其代表品种有增效醚、增效砜、增效酯、增效醛，它们的主要增效对象是拟除虫菊酯。对某些氨基甲酸酯和有机磷杀虫剂有时也有增效作用。胡椒基增效剂的作用机制尚未有一致的定论，但大多倾向于认为是抑制昆虫体内的多功能氧化酶（mfo）系统，以减少其对杀虫剂的解毒作用。\n\n![](images/66adb519d7a3a8993eb221f108a2f3e816c4c8cc30c98f8c5822a1653a4c2c1b.jpg)  \n增效醚\n\n增效砜\n\n![](images/3dd88e9e01de7c38dc232723b78b2a28fb569c529bfca5172188497f9b636827.jpg)  \n增效酯\n\n![](images/9d1e76a19875324475be04bcd35e74cf967d4fbb883b94160ad289e2910413a2.jpg)  \n增效醛\n\n（2）有机磷酸酯 主要有以下3个品种：\n\n① 三苯磷： $(\\mathrm{PhO})_{3}\\mathrm{P} = \\mathrm{O",
+      "error": "timed out"
+    },
+    {
+      "index": 36,
+      "img_anchor_id": "0c34ff09264df2b043ecf274204afb0c4b117704861f247f2065bec70bcb4420.jpg",
+      "img_path": "images/0c34ff09264df2b043ecf274204afb0c4b117704861f247f2065bec70bcb4420.jpg",
+      "img_full_path": "/mnt/Data/projs/AgentProjs/bedtimenews-agent/data/农药制剂与加工/images/0c34ff09264df2b043ecf274204afb0c4b117704861f247f2065bec70bcb4420.jpg",
+      "postfix": "jpg",
+      "section_title": "3.4 天然物表面活性剂",
+      "context": " 、鼠李糖酯 $\\mathbb{R}_4$ 、甘露单酯、葡萄糖单酯和甘露糖赤酰糖醇酯。二糖酯包括纤维二糖单酯、纤维二糖双酯、鼠李糖酯 $\\mathbb{R}_1$ 、鼠李糖酯 $\\mathbb{R}_3$ 、海藻糖二酯、海藻糖四酯、麦芽糖单酯、麦芽糖双酯等。多糖酯包括麦芽糖三酯、麦芽三糖三酯及Emulsan等。\n\n② 结构\n\na.鼠李糖酯。铜绿假单胞菌可以合成四种鼠李糖酯，鼠李糖酯的亲水部分由 $1\\sim 2\\mathrm{mol}$ 的鼠李糖组成，憎水部分由癸酸组成。其分子结构通式如下：\n\n\n如果分子结构通式中的 $\\mathbb{R}^1$ 为H， $\\mathbb{R}^2$ 为 $\\beta$ -羟基癸酸时，此化合物为鼠李糖酯 $\\mathbb{R}^2$ ；当 $\\mathbb{R}^2$ 为H时，则为鼠李糖酯 $\\mathbb{R}^4$ 。如果 $\\mathbb{R}^1$ 为 $\\alpha$ -L-吡喃鼠李糖基， $\\mathbb{R}^2$ 为 $\\beta$ -羟基癸酸时，此化合物为鼠李糖酯 $\\mathbb{R}^1$ ；当 $\\mathbb{R}^2$ 为H",
+      "error": "timed out"
+    },
+    {
+      "index": 38,
+      "img_anchor_id": "6e06594ee4eac53cfb41aa8e2780edb638901de628f836f9e5eb5c6a1ffff673.jpg",
+      "img_path": "images/6e06594ee4eac53cfb41aa8e2780edb638901de628f836f9e5eb5c6a1ffff673.jpg",
+      "img_full_path": "/mnt/Data/projs/AgentProjs/bedtimenews-agent/data/农药制剂与加工/images/6e06594ee4eac53cfb41aa8e2780edb638901de628f836f9e5eb5c6a1ffff673.jpg",
+      "postfix": "jpg",
+      "section_title": "3.4 天然物表面活性剂",
+      "context": "，其中一种只在C-6上有一脂肪酸残基，被称为海藻糖霉菌酸单酯，化学结构为 $\\alpha, \\alpha^{\\prime}$ -海藻糖-6-棒状霉菌酸酯。除此之外，还产生了海藻糖霉菌酸双酯和海藻糖四酯等。\n\n除了以海藻糖为亲水基外，也可以其他糖为碳源，得到葡萄糖、果糖、蔗糖的单、二、三霉菌酸酯，其化学结构分别如下：\n\n![](images/00737d98ee410c747081b125dc92f80976b825f0d8136cde777be0377a65f6a6.jpg)  \n甘露糖单酯\n\n葡萄糖-6-棒状霉菌酸酯\n\n![](images/1f845566381c1b1303e07d776fac71a75127f041398a43a2db298976783f3721.jpg)  \n纤维二糖双酯\n\n![](images/8f07aec6e05747af798bd6de50953ab4a426e4df5b1ede4c887d72dfe906d755.jpg)  \n麦芽糖双酯\n\n其中 $\\mathrm{R} = \\mathrm{R}^{1}$ —CH(OH)—CH—（ $\\mathbb{",
+      "error": "timed out"
+    },
+    {
+      "index": 40,
+      "img_anchor_id": "8f07aec6e05747af798bd6de50953ab4a426e4df5b1ede4c887d72dfe906d755.jpg",
+      "img_path": "images/8f07aec6e05747af798bd6de50953ab4a426e4df5b1ede4c887d72dfe906d755.jpg",
+      "img_full_path": "/mnt/Data/projs/AgentProjs/bedtimenews-agent/data/农药制剂与加工/images/8f07aec6e05747af798bd6de50953ab4a426e4df5b1ede4c887d72dfe906d755.jpg",
+      "postfix": "jpg",
+      "section_title": "3.4 天然物表面活性剂",
+      "context": "081b125dc92f80976b825f0d8136cde777be0377a65f6a6.jpg)  \n甘露糖单酯\n\n![](images/6e06594ee4eac53cfb41aa8e2780edb638901de628f836f9e5eb5c6a1ffff673.jpg)  \n葡萄糖-6-棒状霉菌酸酯\n\n![](images/1f845566381c1b1303e07d776fac71a75127f041398a43a2db298976783f3721.jpg)  \n纤维二糖双酯\n\n麦芽糖双酯\n\n其中 $\\mathrm{R} = \\mathrm{R}^{1}$ —CH(OH)—CH—（ $\\mathbb{R}^2$ ）—CO—； $\\mathbb{R}^1$ ， $\\mathbb{R}^2$ 为烷基。\n\nc. 槐糖酯。其由槐二糖通过 $\\beta$ -糖苷键与吸附在 $\\mathrm{C}_{14} \\sim \\mathrm{C}_{19}$ 脂肪酸次末端碳上的羟基相连形成的，这种槐二糖在 C-6 和 C-6' 处的羟基通常被酰基化，脂肪部分通过糖苷键连接到还原糖的末端。脂",
+      "error": "timed out"
+    },
+    {
+      "index": 46,
+      "img_anchor_id": "2f7bf81969c6b670f062359a516db3771e09e8c67578465aa721e8df8fbca986.jpg",
+      "img_path": "images/2f7bf81969c6b670f062359a516db3771e09e8c67578465aa721e8df8fbca986.jpg",
+      "img_full_path": "/mnt/Data/projs/AgentProjs/bedtimenews-agent/data/农药制剂与加工/images/2f7bf81969c6b670f062359a516db3771e09e8c67578465aa721e8df8fbca986.jpg",
+      "postfix": "jpg",
+      "section_title": "3.5.1 聚氧乙烯非离子表面活性剂",
+      "context": "cfa8d756b366fa.jpg)\n\n通过脂肪胺的聚氧乙烯化，可以制备多种商业化产品。聚氧乙烯脂肪胺表面活性剂有阳离子表面活性剂的性质，但随着环氧乙烷碳链个数的增加逐渐体现出非离子表面活性剂的性质。也会根据 $\\mathrm{pH}$ 值不同显示不同的离子性质，碱性或中性介质中呈非离子型，而在酸性介质中呈阳离子型。\n\n脂肪胺类聚氧乙烯醚以其弱阳离子特性使之在羊毛染色和农药乳油配方中用途广泛，它能用作毛发润湿剂和抗菌除臭剂，也可用于促进水溶性组分的吸收、渗透和附着等。\n\n（9）聚氧乙烯酰胺\n\n\n聚氧乙烯酰胺系非离子表面活性剂，是20世纪60年代以来发展起来的一类新型化学品，可用作净洗剂、乳化剂、润湿剂、破乳剂、增塑剂、增稠剂、杀菌剂、抗静电剂、润滑剂、分散剂等。它作为精细化工品的基料之一，用于轻工、纺织、化工、石油、医药、农药、塑料、金属加工等行业。\n\n",
+      "error": "timed out"
+    },
+    {
+      "index": 48,
+      "img_anchor_id": "dd281fe173bc75fc00ad3970b347dc6f3452cd2ba4bba66028c48938f8d007a3.jpg",
+      "img_path": "images/dd281fe173bc75fc00ad3970b347dc6f3452cd2ba4bba66028c48938f8d007a3.jpg",
+      "img_full_path": "/mnt/Data/projs/AgentProjs/bedtimenews-agent/data/农药制剂与加工/images/dd281fe173bc75fc00ad3970b347dc6f3452cd2ba4bba66028c48938f8d007a3.jpg",
+      "postfix": "jpg",
+      "section_title": "3.5.2.3 山梨醇酯(吐温类)",
+      "context": "# 3.5.2.3 山梨醇酯(吐温类)\n\n![](images/dd281fe173bc75fc00ad3970b347dc6f3452cd2ba4bba66028c48938f8d007a3.jpg)\n\n山梨醇酯一般是由分子内失水生成失水山梨醇酯，具有优异的乳化性能。由于山梨醇具有立体层叠式的结构，提高了耐热性和乳化性[8]，同时还有低温流动性，常用于机械油、润滑油、工业用的各种润滑剂、缓蚀剂、油性消泡剂、乳化聚合用稳定剂及亲油性分散剂等。\n\n",
+      "error": "timed out"
+    },
+    {
+      "index": 50,
+      "img_anchor_id": "08ccdd0f0c99b589ad0b00fb7046a8383ab8d128796f6fa65431fbd9bb5408fb.jpg",
+      "img_path": "images/08ccdd0f0c99b589ad0b00fb7046a8383ab8d128796f6fa65431fbd9bb5408fb.jpg",
+      "img_full_path": "/mnt/Data/projs/AgentProjs/bedtimenews-agent/data/农药制剂与加工/images/08ccdd0f0c99b589ad0b00fb7046a8383ab8d128796f6fa65431fbd9bb5408fb.jpg",
+      "postfix": "jpg",
+      "section_title": "3.5.3.2 氧化铵",
+      "context": "# 3.5.3.2 氧化铵\n\n![](images/08ccdd0f0c99b589ad0b00fb7046a8383ab8d128796f6fa65431fbd9bb5408fb.jpg)\n\n氧化铵是具有极性结构的非离子表面活性剂，在水溶液中会根据溶液 $\\mathrm{pH}$ 值的不同，显示不同的离子性质。在中性或碱性条件下，氧化铵在水溶液中以不电离的水化物胶束存在，显示非离子特性；在酸性溶液中，会显示一定的弱阳离子性，与阴离子表面活性剂会生成沉淀，所以氧化铵在 $\\mathrm{pH}$ 值小于7的酸性条件下使用不能和阴离子表面活性剂复配。氧化铵的表面活性与其烷基碳链的碳原子数目有关，小于16个碳的产品有较好的表面活性，小于10个碳时会失去表面活性，具有类似二乙醇胺的性质；分子碳链大于16的氧化铵，几乎不能溶于水。\n\n氧化铵被广泛地用于沐浴露等日化产品。在碱性或中性条件下氧化铵呈非离子特点，与阴离子、非离子、阳离子、两性离子表面活性剂都能很好地复配，并显示协同效应。氧化铵具有优良的泡沫性能与增稠作用，对皮肤保湿具有调理作用，无毒性，温和无刺激性。氧化铵与阴离子表面活性剂复配时，可减弱和控制阴离子表面活性剂使蛋白质变性的作用，从而降低阴离子表面活性剂对人体皮肤、眼睛的刺激等作用。\n\n",
+      "error": "timed out"
+    },
+    {
+      "index": 62,
+      "img_anchor_id": "191136947c4fa7ac54b3fe66daa2821649ce9b77556a70406255855ae86fadd0.jpg",
+      "img_path": "images/191136947c4fa7ac54b3fe66daa2821649ce9b77556a70406255855ae86fadd0.jpg",
+      "img_full_path": "/mnt/Data/projs/AgentProjs/bedtimenews-agent/data/农药制剂与加工/images/191136947c4fa7ac54b3fe66daa2821649ce9b77556a70406255855ae86fadd0.jpg",
+      "postfix": "jpg",
+      "section_title": "3.10.5 蒙脱土",
+      "context": "散性、吸附性、离子交换性、膨胀性和悬浮性等。图3-16显示了无机蒙脱土的热稳定性能，其热失重过程可以分为3个阶段：第一\n\n![](images/a6940d18d275e9029c873dba8332fb7367ca7ed243e83d9e0600f8ec7be79a87.jpg)\n\n![](images/1428b7d872bd4a2bdaa6f10caf982ab02ec84f633501ea948b5d807f89145667.jpg)  \n图3-15 蒙脱土的SEM图和水溶液显微镜图\n\n图3-16 无机蒙脱土热失重谱图\n\n阶段从室温到 $100^{\\circ}\\mathrm{C}$ ，这一阶段存在着 $2\\%$ 的微弱失重，主要是其表面吸附的游离水挥发而造成的；第二阶段从 $100 \\sim 200^{\\circ}\\mathrm{C}$ ，这一阶段的失重约为 $7\\%$ ，主要是由于蒙脱土片层间失去物理或化学吸附水的缘故；第三阶段从 $200 \\sim 600^{\\circ}\\mathrm{C}$ ，这一阶段失重现象不明显，是由于构成蒙脱土片层的主要成分为无机硅酸盐，其热稳定性",
+      "error": "timed out"
+    },
+    {
+      "index": 72,
+      "img_anchor_id": "7ab94fcf2171994f78789c9b8238f11cb1372d10c47f15fbafd23ae1759f07ec.jpg",
+      "img_path": "images/7ab94fcf2171994f78789c9b8238f11cb1372d10c47f15fbafd23ae1759f07ec.jpg",
+      "img_full_path": "/mnt/Data/projs/AgentProjs/bedtimenews-agent/data/农药制剂与加工/images/7ab94fcf2171994f78789c9b8238f11cb1372d10c47f15fbafd23ae1759f07ec.jpg",
+      "postfix": "jpg",
+      "section_title": "6.2.2.2 薄膜水",
+      "context": "# 6.2.2.2 薄膜水\n\n粉粒进一步被润湿时，在吸附水周围形成薄膜水，这是由于颗粒表面吸附水后还有剩余的未被平衡掉的范德华分子力（主要是表面引力，其次是吸附水内层的分子引力），因为水的偶极分子围绕水层呈定向排列，以及多少受到些扩散层离子的水化作用，所以薄膜水和颗粒表面的结合力要比吸附水弱得多，其分子的活动自由度较大。据研究，薄膜水分子仅由超过重力6万倍的力吸附着。薄膜水的主要特征是在分子力的作用下，具有在颗粒间迁移的能\n\n力，而与重力无关。如图6-1所示，有两个相邻的等径颗粒A和B，若颗粒A的水膜较厚，位于 $F$ 处的薄膜水距颗粒B的中心较距颗粒A的中心近，因此，薄膜水开始向颗粒B移动，即颗粒A周围较厚的水膜开始向颗粒B移动，直至两者的水膜厚度相等为止。\n\n当两颗粒间的距离小于两颗粒的电分子引力半径 $ab$ 、 $cd$ 之和时，两颗粒间引力相互影响范围（ebfd）内的薄膜水，就同时受到两个颗粒的电分子引力作用，从而具有较大的黏性。颗粒间距离越小，薄膜水的黏性就越大，颗粒就越不易发生相对移动；因此，薄膜水的厚度不仅影响粉料的物理力学性质（如成粒性、压缩性、可塑性等），还决定了颗粒的机械强度。\n\n吸附水和薄膜水合起来即组成分子结合水，在粉体力学上可视作为颗粒的外壳，在外力的作用下，它和颗粒一起变形，并且分子水膜使颗粒彼此黏结，这种情况就是粉状物料粒化后会具有强度的原因之一。\n\n一般来讲，质地疏松、亲水性好、粒度小的物料，其最大分子结合水较大。当达到最大的分子结合水以后，物料就能在外力的作用下，表现出塑性，这时的粒化过程会较顺利。\n\n![](images/bb5f4fb96a5a520418d7a483cddf6e38c2a2c924f3453de7938182d87391527f.jpg)  \n图6-1 薄膜水示意图\n\n![](images/7ab94fcf2171994f78789c9b8238f11cb1372d10c47f15fbafd23ae1759f07ec.jpg)  \n图6-2 毛细管水示意图\n\n",
+      "error": "timed out"
+    }
+  ],
+  "context_failed": [
+    {
+      "index": 12,
+      "img_anchor_id": "becf33334abe3abfd9a5ea5a92ae11d9f80041df1eaff06a7f535853add81233.jpg",
+      "img_path": "images/becf33334abe3abfd9a5ea5a92ae11d9f80041df1eaff06a7f535853add81233.jpg",
+      "img_full_path": "/mnt/Data/projs/AgentProjs/bedtimenews-agent/data/农药制剂与加工/images/becf33334abe3abfd9a5ea5a92ae11d9f80041df1eaff06a7f535853add81233.jpg",
+      "postfix": "jpg",
+      "section_title": "2.4.3.3 三角形法应用实例",
+      "context": "\n如图2-10所示，用三角形法作三元相图：\n\n① 分别配制油相、水相、助剂相。  \n② 先将油相与助剂相按一定质量比混合均匀。要求总质量一定（如 $10\\mathrm{g}$ ）并形成系列配比（如 $\\mathrm{O}:\\mathrm{S} = 1:9,2:8,\\dots ,9:1)$ 。  \n③ 在连续搅拌状态下将水相逐渐滴加到“ $\\mathrm{O} + \\mathrm{S}$ ”中，分别记录混合物发生透明、浑浊、液晶转折点时的水相用量，并计算各点时油相、助剂相、水相各自的质量分数。\n\n图2-10 三角形法制作三元相图示意图\n\n【例2-6】 $80\\%$ 敌草隆水分散粒剂分散剂的筛选\n\n水分散粒剂与可湿性粉剂一样，具有出色的悬浮性、分散性和稳定性；水分散粒剂具有更好的流动性，易于从容器中取出；且该剂型无粉尘飞扬，对施药者安全；其可制备成高浓度制剂，降低贮运费等。\n\n然而，水分散粒剂的成本较可湿性粉剂要高，其原因主要在于对助剂性能的要求更高，如可湿性粉剂中所采用的木质素磺酸盐钠盐类和萘磺酸钠盐甲醛缩合物类助剂，由于对水的硬度较敏感、热贮稳定性较差等原因在水分散粒剂中一般无法达到该",
+      "error": "timed out"
+    },
+    {
+      "index": 16,
+      "img_anchor_id": "271efe81c45d953d5c6fbf4efabf6a31ae18811028b558b8f59ab0e6b94bfb78.jpg",
+      "img_path": "images/271efe81c45d953d5c6fbf4efabf6a31ae18811028b558b8f59ab0e6b94bfb78.jpg",
+      "img_full_path": "/mnt/Data/projs/AgentProjs/bedtimenews-agent/data/农药制剂与加工/images/271efe81c45d953d5c6fbf4efabf6a31ae18811028b558b8f59ab0e6b94bfb78.jpg",
+      "postfix": "jpg",
+      "section_title": "2.4.4.1 正交试验设计的优点",
+      "context": "设计有上述不足，但它能通过部分试验找到最优水平组合[4]。\n\n如对于3因素3水平试验，若不考虑交互作用，可利用正交表（3）安排，试验方案仅包含9个水平组合，就能反映试验方案包含27个水平组合的全面试验的情况，找出最佳的生产条件。\n\n在试验安排中，每个因素在研究的范围内选几个水平，就好比在选优区内打上网格，如果网格上的每个点都做试验，就是全面试验。如上例中，3个因素的选优区可以用一个立方体表示，3个因素各取3个水平，把立方体划分成27个格点，反映在图上就是立方体内的27个交叉点，见图2-14。\n\n(a)\n\n![](images/4eede5e6cd71665080649bd11e5989f999c065e50bc6521084146a79e2438910.jpg)  \n(b)   \n图2-14 3因素水平试验的均衡分散立体图\n\n若27个网格点都试验，就是全面试验，其试验方案如图2-14（b）所示。\n\n3因素3水平的全面试验水平组合数为 $3^{3} = 27$ ，4因素3水平的全面试验水平组合数为 $3^{4} = 81$ ，5因素3水平的全面试验水平组合数为 $3^{5} = 243$",
+      "error": "timed out"
+    },
+    {
+      "index": 24,
+      "img_anchor_id": "1a7188061b1bcc046be36745ea8134807f7d6abb018125b0da5cca6b701c3f23.jpg",
+      "img_path": "images/1a7188061b1bcc046be36745ea8134807f7d6abb018125b0da5cca6b701c3f23.jpg",
+      "img_full_path": "/mnt/Data/projs/AgentProjs/bedtimenews-agent/data/农药制剂与加工/images/1a7188061b1bcc046be36745ea8134807f7d6abb018125b0da5cca6b701c3f23.jpg",
+      "postfix": "jpg",
+      "section_title": "3.2.1 乳化剂",
+      "context": "# 3.2.1 乳化剂\n\n乳化剂是表面活性剂的一种，是制备乳状液并赋予它一个最低稳定度所用的物质，其基本作用是能使原本互不相溶的两种液体，在乳化剂存在下使其中一种液体容易形成很小的液珠，均匀地分散在另一种液体中。液珠的直径一般大于 $0.1\\mu \\mathrm{m}$ ，此种体系皆有一个最低的稳定度，这个稳定度可因有表面活性剂或固体粉末的存在而大大增加。\n\n农药乳状液基本分为两种类型：一种是水包油型（O/W型），此时油是分散相，水是连续相，这是化学农药乳状液的基本类型，农药乳油、浓乳剂、固体乳剂、微乳剂及水悬剂等施用时都是此类型的乳状液[图3-6（a）]；另一种是油包水型（W/O型），水作分散相，油作连续相，例如农药反转型乳油[图3-6（b）]。\n\n![](images/de5736af4d9e2fad57073081c610c1ebf3adf63ce6c7b35655ca52dd3e2b69cf.jpg)  \n(a)O/W型\n\n![](images/1a7188061b1bcc046be36745ea8134807f7d6abb018125b0da5cca6b701c3f23.jpg)  \n(b) W/O型  \n图3-6 乳状液\n\n农药乳化剂应具备的基本性能是：\n\n① 乳化性能好，用量少，适用品种多，能达到较高的乳化水平，能配制高含量制剂；  \n② 自动分散性能好，所配制剂在稀释时，自动或稍加搅拌便能形成适当粒径的、稳定性符合要求的乳状液；  \n③ 与原药、溶剂及其他组分有良好的互溶性，低温时不分层或析出结晶、沉淀；  \n④ 发挥药效好，乳油稀释后喷洒在施药对象上有很好的黏着性、润湿性、渗透性，以便于更好地发挥药效；  \n⑤ 黏度低，流动性好，闪点较高，生产管理和使用方便、安全。\n\n农药用乳化剂一般都是用各种乳化剂单体，根据被乳化对象的性质调配而成的，即一般乳化剂都是混合型乳化剂。乳化剂按化学结构可分为以下两种：\n\n",
+      "error": "timed out"
+    },
+    {
+      "index": 26,
+      "img_anchor_id": "777ed92d865b8f58a05d91ed6c1cbc82abc96592513667dec0be242175d03501.jpg",
+      "img_path": "images/777ed92d865b8f58a05d91ed6c1cbc82abc96592513667dec0be242175d03501.jpg",
+      "img_full_path": "/mnt/Data/projs/AgentProjs/bedtimenews-agent/data/农药制剂与加工/images/777ed92d865b8f58a05d91ed6c1cbc82abc96592513667dec0be242175d03501.jpg",
+      "postfix": "jpg",
+      "section_title": "3.2.5 增效剂",
+      "context": "3，4-亚甲二氧苄基（胡椒基），是增效剂中品种最多、应用最广的一类，其代表品种有增效醚、增效砜、增效酯、增效醛，它们的主要增效对象是拟除虫菊酯。对某些氨基甲酸酯和有机磷杀虫剂有时也有增效作用。胡椒基增效剂的作用机制尚未有一致的定论，但大多倾向于认为是抑制昆虫体内的多功能氧化酶（mfo）系统，以减少其对杀虫剂的解毒作用。\n\n![](images/66adb519d7a3a8993eb221f108a2f3e816c4c8cc30c98f8c5822a1653a4c2c1b.jpg)  \n增效醚\n\n增效砜\n\n![](images/3dd88e9e01de7c38dc232723b78b2a28fb569c529bfca5172188497f9b636827.jpg)  \n增效酯\n\n![](images/9d1e76a19875324475be04bcd35e74cf967d4fbb883b94160ad289e2910413a2.jpg)  \n增效醛\n\n（2）有机磷酸酯 主要有以下3个品种：\n\n① 三苯磷： $(\\mathrm{PhO})_{3}\\mathrm{P} = \\mathrm{O",
+      "error": "timed out"
+    },
+    {
+      "index": 40,
+      "img_anchor_id": "8f07aec6e05747af798bd6de50953ab4a426e4df5b1ede4c887d72dfe906d755.jpg",
+      "img_path": "images/8f07aec6e05747af798bd6de50953ab4a426e4df5b1ede4c887d72dfe906d755.jpg",
+      "img_full_path": "/mnt/Data/projs/AgentProjs/bedtimenews-agent/data/农药制剂与加工/images/8f07aec6e05747af798bd6de50953ab4a426e4df5b1ede4c887d72dfe906d755.jpg",
+      "postfix": "jpg",
+      "section_title": "3.4 天然物表面活性剂",
+      "context": "081b125dc92f80976b825f0d8136cde777be0377a65f6a6.jpg)  \n甘露糖单酯\n\n![](images/6e06594ee4eac53cfb41aa8e2780edb638901de628f836f9e5eb5c6a1ffff673.jpg)  \n葡萄糖-6-棒状霉菌酸酯\n\n![](images/1f845566381c1b1303e07d776fac71a75127f041398a43a2db298976783f3721.jpg)  \n纤维二糖双酯\n\n麦芽糖双酯\n\n其中 $\\mathrm{R} = \\mathrm{R}^{1}$ —CH(OH)—CH—（ $\\mathbb{R}^2$ ）—CO—； $\\mathbb{R}^1$ ， $\\mathbb{R}^2$ 为烷基。\n\nc. 槐糖酯。其由槐二糖通过 $\\beta$ -糖苷键与吸附在 $\\mathrm{C}_{14} \\sim \\mathrm{C}_{19}$ 脂肪酸次末端碳上的羟基相连形成的，这种槐二糖在 C-6 和 C-6' 处的羟基通常被酰基化，脂肪部分通过糖苷键连接到还原糖的末端。脂",
+      "error": "timed out"
+    },
+    {
+      "index": 86,
+      "img_anchor_id": "60cf5694b747102114a913cccd057a9d8a8aff44e842d9f186443680448ad431.jpg",
+      "img_path": "images/60cf5694b747102114a913cccd057a9d8a8aff44e842d9f186443680448ad431.jpg",
+      "img_full_path": "/mnt/Data/projs/AgentProjs/bedtimenews-agent/data/农药制剂与加工/images/60cf5694b747102114a913cccd057a9d8a8aff44e842d9f186443680448ad431.jpg",
+      "postfix": "jpg",
+      "section_title": "14.4.2.2 功能性二氧化硅",
+      "context": "用量稍高，控制在 $0.4\\% \\sim 2\\%$\n\n上海外电国际集团作为德国瓦克在农化领域的一级代理商，始终致力于其产品在农化行业的应用推广，根据实际应用来看，亲水型气相法二氧化硅，特别是半疏水型的产品可以显著改善可分散油悬浮剂目前存在的析油率高、沉淀结底的问题，而且不影响产品的二次分散。\n\n以亲水 $\\mathrm{HKD}^{\\text{®}}$ N20为例，在烟·硝·莠OD配方中添加 $0.2\\%$ 气相法白炭黑，就可以显著改善析油和结底，见图14-3，其热贮和冷贮情况见表14-5。\n\n图14-3 白炭黑对烟·硝·莠OD热贮和冷贮稳定性的影响图\n\n表 14-5 白炭黑对烟·硝·莠 OD 热贮和冷贮稳定性的影响  \n\n<table><tr><td>序号</td><td>差异配方</td><td>贮存温度/℃</td><td>贮存时间</td><td>贮存后性状</td></tr><tr><td>A</td><td>烟·硝·莠OD+0.2%HDK®N20</td><td>54</td><td>14d</td><td>3~4次摇晃可以再分散</td></tr><tr><td>B</t",
+      "error": "timed out"
+    },
+    {
+      "index": 108,
+      "img_anchor_id": "47ca7ad82baf9580b533d38fa51333eed4e989ea0e19d1dd97171380ecb93298.jpg",
+      "img_path": "images/47ca7ad82baf9580b533d38fa51333eed4e989ea0e19d1dd97171380ecb93298.jpg",
+      "img_full_path": "/mnt/Data/projs/AgentProjs/bedtimenews-agent/data/农药制剂与加工/images/47ca7ad82baf9580b533d38fa51333eed4e989ea0e19d1dd97171380ecb93298.jpg",
+      "postfix": "jpg",
+      "section_title": "15.4.2.4 释放环境",
+      "context": "# 15.4.2.4 释放环境\n\n不同释放介质、 $\\mathrm{pH}$ 值、温度等因素均会影响微胶囊的释放速率。有研究表明，高效氯氟氰菊酯聚氨酯微胶囊在水中和 $20\\%$ 乙腈水溶液中分别进行释放，释放量达到 $6\\%$ 时，在水中需要35d以上，而在 $20\\%$ 乙腈水溶液中仅需要8h左右（图15-14）。在不同 $\\mathrm{pH}$ 值溶液中释放速率的差异主要是由于溶解度的差异造成的，溶解度大的有效成分产生高渗透压，使其穿过囊壁的速率加快。另外，对于一些特定壁材的微胶囊， $\\mathrm{pH}$ 的变化可引起壁材结构发生变化，导致囊壁的通透性发生变化，从而改变有效成分的释放速率。如海藻酸-壳聚糖微胶囊在 $\\mathrm{pH}$ 为 $1.5\\sim 2.0$ 时通透性较弱，在 $\\mathrm{pH}$ 为6.8时通透性较强，改变其释放环境的 $\\mathrm{pH}$ 值，则可改变释放速率。\n\n![](images/e9788e392c019bfa9a4d9cdb3d0f2c482b0446e867603a428bf2e7587637b413.jpg)  \n(a)\n\n(b)   \n图15-14 高效氯氟氰菊酯聚氨酯微胶囊在不同介质中的释放曲线  \n![](images/47ca7ad82baf9580b533d38fa51333eed4e989ea0e19d1dd97171380ecb93298.jpg)  \n(a) 水；(b) $20\\%$ 乙腈水溶液\n\n",
+      "error": "timed out"
+    }
+  ]
+}

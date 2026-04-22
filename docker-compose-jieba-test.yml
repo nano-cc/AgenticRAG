@@ -1,0 +1,29 @@
+# PostgreSQL + pg_jieba 测试配置
+# 用于中文全文检索测试
+
+services:
+  # PostgreSQL + pg_jieba
+  postgres-jieba:
+    build:
+      context: ./containers/postgres-jieba
+      dockerfile: Dockerfile
+    container_name: pesticide-jieba-test
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: jieba_test_db
+      POSTGRES_INITDB_ARGS: "--encoding=UTF-8 --lc-collate=C --lc-ctype=C"
+    volumes:
+      - postgres_jieba_data:/var/lib/postgresql/data
+    ports:
+      - "5434:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d jieba_test_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: no
+
+volumes:
+  postgres_jieba_data:
+    driver: local

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PesticideRAG API - Swagger UI</title>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- 使用国内CDN：staticfile.org -->
+    <link href="https://cdn.staticfile.org/swagger-ui/5.10.0/swagger-ui.css" rel="stylesheet" type="text/css"/>
+    <link rel="shortcut icon" href="https://fastapi.tiangolo.com/img/favicon.png">
+    <style>
+        html {
+            box-sizing: border-box;
+            overflow: -moz-scrollbars-vertical;
+            overflow-y: scroll;
+        }
+        *, *:before, *:after {
+            box-sizing: inherit;
+        }
+        body {
+            margin:0;
+            background: #fafafa;
+        }
+    </style>
+</head>
+<body>
+    <div id="swagger-ui"></div>
+    <!-- 使用国内CDN：staticfile.org -->
+    <script src="https://cdn.staticfile.org/swagger-ui/5.10.0/swagger-ui-bundle.js" charset="UTF-8"></script>
+    <script src="https://cdn.staticfile.org/swagger-ui/5.10.0/swagger-ui-standalone-preset.js" charset="UTF-8"></script>
+    <script>
+        window.onload = function() {
+            const ui = SwaggerUIBundle({
+                url: '/openapi.json',
+                dom_id: '#swagger-ui',
+                deepLinking: true,
+                presets: [
+                    SwaggerUIBundle.presets.apis,
+                    SwaggerUIBundle.SwaggerUIStandalonePreset
+                ],
+                layout: "BaseLayout",
+                plugins: [
+                    SwaggerUIBundle.plugins.DownloadUrl
+                ],
+            });
+        }
+    </script>
+</body>
+</html>

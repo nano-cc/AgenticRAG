@@ -1,0 +1,36 @@
+# Celery
+celery>=5.4.0
+flower>=2.0.0
+
+# Database
+psycopg2-binary==2.9.11
+sqlalchemy>=2.0.36
+greenlet>=3.0.0
+
+# PostgreSQL Vector
+pgvector>=0.3.0
+
+# Redis
+redis>=5.0.0
+
+# Elasticsearch
+elasticsearch>=8.0.0
+
+# MinIO
+minio>=7.0.0
+
+# Pydantic
+pydantic>=2.11.0
+pydantic-settings>=2.10.1
+
+# LangChain
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langgraph>=0.2.0
+
+# HTTP Client
+httpx>=0.28.0
+aiohttp>=3.11.0
+
+# Utils
+python-dotenv>=1.0.0

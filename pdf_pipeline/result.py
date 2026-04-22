@@ -1,0 +1,15 @@
+import requests
+
+github_token = "eyJ0eXBlIjoiSldUIiwiYWxnIjoiSFM1MTIifQ.eyJqdGkiOiI1NjMwMDMwMSIsInJvbCI6IlJPTEVfUkVHSVNURVIiLCJpc3MiOiJPcGVuWExhYiIsImlhdCI6MTc3NDM2MzU2NywiY2xpZW50SWQiOiJsa3pkeDU3bnZ5MjJqa3BxOXgydyIsInBob25lIjoiIiwib3BlbklkIjpudWxsLCJ1dWlkIjoiZTQyODU1ZTYtZjVhNi00NjBlLTkxODktMWRiMDRiMzZmNTVmIiwiZW1haWwiOiIiLCJleHAiOjE3ODIxMzk1Njd9.dboFHucPr3AIn7RO8LQOkBRPEnzwPexK4seCO9chF9scna15tT7rS6kxVnz7scm8CSJHExmAp8hHjhKk3nyfWg"
+token = "eyJ0eXBlIjoiSldUIiwiYWxnIjoiSFM1MTIifQ.eyJqdGkiOiI4NzAwMDk2NyIsInJvbCI6IlJPTEVfUkVHSVNURVIiLCJpc3MiOiJPcGVuWExhYiIsImlhdCI6MTc3NDM1ODQ5MCwiY2xpZW50SWQiOiJsa3pkeDU3bnZ5MjJqa3BxOXgydyIsInBob25lIjoiIiwib3BlbklkIjpudWxsLCJ1dWlkIjoiODJmOWUyMmUtYzFkMS00YjNiLWIxZTItNzlkZGEwMWRlY2MzIiwiZW1haWwiOiIiLCJleHAiOjE3ODIxMzQ0OTB9.PdViO77shQlbwiNTeGpxtxCsvy0nRvhd44loNjr0U0tSXabiznkzqp8Lfh771OUUzdu9WUCLmX0S2nUyyvi6UQ"
+batch_id = "64748f80-fffe-4d78-a15c-f5216093795d"
+url = f"https://mineru.net/api/v4/extract-results/batch/{batch_id}"
+header = {
+    "Content-Type": "application/json",
+    "Authorization": f"Bearer {github_token}"
+}
+
+res = requests.get(url, headers=header)
+print(res.status_code)
+print(res.json())
+print(res.json()["data"])

@@ -1,0 +1,77 @@
+/* PesticideRAG 自定义样式 */
+
+/* 主色调 - 绿色主题 */
+:root {
+  --primary-color: #16a34a;
+  --primary-hover: #15803d;
+  --background-light: #f0fdf4;
+  --border-color: #bbf7d0;
+}
+
+/* 欢迎页面样式 */
+.chainlit-markdown {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.chainlit-markdown h1 {
+  color: var(--primary-color);
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.chainlit-markdown table {
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+
+.chainlit-markdown th {
+  background-color: var(--background-light);
+  color: var(--primary-color);
+}
+
+/* 消息气泡 */
+.message-user {
+  background: linear-gradient(135deg, #16a34a 0%, #22c55e 100%) !important;
+  color: white !important;
+  border-radius: 12px !important;
+}
+
+.message-assistant {
+  background: #f9fafb !important;
+  border-radius: 12px !important;
+}
+
+/* 操作按钮 */
+.action-button {
+  background-color: var(--primary-color) !important;
+  color: white !important;
+  border-radius: 8px !important;
+}
+
+.action-button:hover {
+  background-color: var(--primary-hover) !important;
+}
+
+/* 文件上传区域 */
+.upload-area {
+  border: 2px dashed var(--border-color) !important;
+  background-color: var(--background-light) !important;
+  border-radius: 12px !important;
+}
+
+.upload-area:hover {
+  border-color: var(--primary-color) !important;
+  background-color: #dcfce7 !important;
+}
+
+/* 暗色主题支持 */
+[data-theme="dark"] .message-assistant {
+  background: #1f2937 !important;
+}
+
+[data-theme="dark"] .upload-area {
+  background: #14532d !important;
+  border-color: #166534 !important;
+}
